@@ -1,4 +1,4 @@
-# MobSupply CRM
+# MobSupply SAAS
 
 Um sistema de gestão empresarial completo (CRM, estoque, vendas e relatórios), desenvolvido em **Node.js (backend)** e **React + TypeScript (frontend)**.  
 Projeto da **CasaMob** focado em integrar fluxo de vendas, relatórios e gestão de estoque de forma prática.
